@@ -50,3 +50,15 @@ ruby-3.1.7:
 ruby-3.2.11:
   image: ruby:3.2.11
   <<: *default_script
+
+ruby-3.3.14:
+  image: ruby:3.3.14
+  <<: *default_script
+
+ruby-3.4.13:
+  image: ruby:3.4.13
+  <<: *default_script
+
+ruby-4.0.10:
+  image: ruby:4.0.10
+  <<: *default_script
