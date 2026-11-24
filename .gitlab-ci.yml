@@ -39,14 +39,14 @@ ruby-2.7.8:
   image: ruby:2.7.8
   <<: *default_script
 
-ruby-3.0.6:
-  image: ruby:3.0.6
+ruby-3.0.7:
+  image: ruby:3.0.7
   <<: *default_script
 
-ruby-3.1.4:
-  image: ruby:3.1.4
+ruby-3.1.7:
+  image: ruby:3.1.7
   <<: *default_script
 
-ruby-3.2.2:
-  image: ruby:3.2.2
+ruby-3.2.11:
+  image: ruby:3.2.11
   <<: *default_script
