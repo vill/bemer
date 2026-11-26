@@ -11,5 +11,6 @@ gem "wwtd", "~> 1.4.0"
 gem "railties", "~> 6.1.0"
 gem "actionmailer", "~> 6.1.0"
 gem "sprockets-rails", "~> 3.4.0"
+gem "base64", require: false
 
 gemspec path: "../"

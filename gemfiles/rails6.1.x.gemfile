@@ -10,5 +10,6 @@ gem "rspec-rails", "~> 3.9.0"
 gem "wwtd", "~> 1.4.0"
 gem "railties", "~> 6.1.0"
 gem "actionmailer", "~> 6.1.0"
+gem "base64", require: false
 
 gemspec path: "../"
