@@ -14,6 +14,7 @@ gem "wwtd", "~> 1.4.0"
 gem "railties", "~> 6.1.0"
 gem "actionmailer", "~> 6.1.0"
 gem "mutex_m", require: false
+gem "drb", require: false
 gem "base64", require: false
 gem "bigdecimal", require: false
 

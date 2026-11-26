@@ -26,8 +26,9 @@ def build_appraise(name, rails_version, sprockets_rails_version = nil)
     end
 
     gem 'mutex_m', require: false if rails_version[0].to_i > 3
+    gem 'drb',     require: false if %w[6.0.0 6.1.0].include?(rails_version)
 
-    if %w[5.2.0 6.0.0 6.1.0].include?(rails_version)
+    if %w[4.1.0 4.2.0 5.0.0 5.1.0 5.2.0 6.0.0 6.1.0].include?(rails_version)
       gem 'base64',     require: false
       gem 'bigdecimal', require: false
     end
