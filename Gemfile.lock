@@ -79,6 +79,7 @@ GEM
     nokogiri (1.14.2)
       mini_portile2 (~> 2.8.0)
       racc (~> 1.4)
+    ostruct (0.6.3)
     racc (1.6.2)
     rack (2.2.6.3)
     rack-test (2.0.2)
@@ -143,6 +144,7 @@ DEPENDENCIES
   appraisal (~> 2.4.1)
   bemer!
   fuubar (~> 2.5.0)
+  ostruct
   railties (~> 7.0.4.2)
   rake (~> 12.3.3)
   rspec (~> 3.9.0)

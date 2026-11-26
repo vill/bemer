@@ -4,6 +4,7 @@ source "https://rubygems.org"
 
 gem "fuubar", "~> 2.5.0"
 gem "rake", "~> 12.3.3"
+gem "ostruct", require: false
 gem "rspec", "~> 3.9.0"
 gem "rspec-html-matchers", "~> 0.9.2"
 gem "rspec-rails", "~> 3.9.0"
@@ -13,5 +14,6 @@ gem "actionmailer", "~> 6.0.0"
 gem "sprockets-rails", "~> 3.1.0"
 gem "mutex_m", require: false
 gem "base64", require: false
+gem "bigdecimal", require: false
 
 gemspec path: "../"
