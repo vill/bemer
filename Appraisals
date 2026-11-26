@@ -25,7 +25,7 @@ def build_appraise(name, rails_version, sprockets_rails_version = nil)
       gem 'loofah', '!= 2.21.0', '!= 2.21.1'
     end
 
-    gem 'mutex_m', require: false if %w[5.2.0 6.0.0].include?(rails_version)
+    gem 'mutex_m', require: false if rails_version[0].to_i > 3
 
     if %w[5.2.0 6.0.0 6.1.0].include?(rails_version)
       gem 'base64',     require: false
