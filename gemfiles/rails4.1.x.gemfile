@@ -13,8 +13,5 @@ gem "rspec-rails", "~> 3.9.0"
 gem "wwtd", "~> 1.4.0"
 gem "railties", "~> 4.1.0"
 gem "actionmailer", "~> 4.1.0"
-gem "mutex_m", require: false
-gem "base64", require: false
-gem "bigdecimal", require: false
 
 gemspec path: "../"

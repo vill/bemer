@@ -25,12 +25,12 @@ def build_appraise(name, rails_version, sprockets_rails_version = nil)
       gem 'loofah', '!= 2.21.0', '!= 2.21.1'
     end
 
-    gem 'mutex_m', require: false if rails_version[0].to_i > 3
-    gem 'drb',     require: false if %w[6.0.0 6.1.0].include?(rails_version)
-
-    if %w[4.1.0 4.2.0 5.0.0 5.1.0 5.2.0 6.0.0 6.1.0].include?(rails_version)
+    # Legacy Rails branches tested on Ruby 3.4 and newer.
+    if %w[6.0.0 6.1.0].include?(rails_version)
       gem 'base64',     require: false
       gem 'bigdecimal', require: false
+      gem 'drb',        require: false
+      gem 'mutex_m',    require: false
     end
 
     next if rails_version[0].to_i > 3
