@@ -27,10 +27,11 @@ def build_appraise(name, rails_version, sprockets_rails_version = nil)
 
     # Legacy Rails branches tested on Ruby 3.4 and newer.
     if %w[6.0.0 6.1.0].include?(rails_version)
-      gem 'base64',     require: false
-      gem 'bigdecimal', require: false
-      gem 'drb',        require: false
-      gem 'mutex_m',    require: false
+      gem 'base64',         require: false
+      gem 'bigdecimal',     require: false
+      gem 'drb',            require: false
+      gem 'mutex_m',        require: false
+      gem 'ruby2_keywords', require: false
     end
 
     next if rails_version[0].to_i > 3

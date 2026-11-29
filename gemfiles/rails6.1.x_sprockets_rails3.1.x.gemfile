@@ -18,5 +18,6 @@ gem "base64", require: false
 gem "bigdecimal", require: false
 gem "drb", require: false
 gem "mutex_m", require: false
+gem "ruby2_keywords", require: false
 
 gemspec path: "../"

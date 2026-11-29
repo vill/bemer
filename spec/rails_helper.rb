@@ -4,6 +4,10 @@ ENV['RAILS_ENV'] = 'test'
 
 require_relative 'dummy/config/environment'
 
+unless Module.private_method_defined?(:ruby2_keywords)
+  require 'ruby2_keywords' if Gem.loaded_specs.key?('ruby2_keywords')
+end
+
 require 'rspec/rails'
 require 'spec_helper'
 require 'fuubar'
