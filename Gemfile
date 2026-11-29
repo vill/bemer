@@ -11,6 +11,15 @@ gem 'fuubar', '~> 2.5.0'
 # Rake is a Make-like program implemented in Ruby
 gem 'rake', '~> 12.3.3'
 
+# Rake 12.3.3 requires ostruct, which is no longer a default gem in Ruby 4.0.
+gem 'ostruct', require: false
+
+# The dummy Rails app requires logger, which is no longer a default gem in Ruby 4.0.
+gem 'logger', require: false
+
+# Older Active Support versions require benchmark without declaring it as a dependency.
+gem 'benchmark', require: false
+
 # BDD for Ruby
 gem 'rspec', '~> 3.9.0'
 
