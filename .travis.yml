@@ -75,12 +75,25 @@ gemfile:
   - gemfiles/rails6.1.x_sprockets_rails3.2.x.gemfile
   - gemfiles/rails6.1.x_sprockets_rails3.3.x.gemfile
   - gemfiles/rails6.1.x_sprockets_rails3.4.x.gemfile
+  - gemfiles/rails6.1.x_sprockets_rails3.5.x.gemfile
   - gemfiles/rails7.0.x.gemfile
   - gemfiles/rails7.0.x_sprockets_rails3.0.x.gemfile
   - gemfiles/rails7.0.x_sprockets_rails3.1.x.gemfile
   - gemfiles/rails7.0.x_sprockets_rails3.2.x.gemfile
   - gemfiles/rails7.0.x_sprockets_rails3.3.x.gemfile
   - gemfiles/rails7.0.x_sprockets_rails3.4.x.gemfile
+  - gemfiles/rails7.0.x_sprockets_rails3.5.x.gemfile
+  - gemfiles/rails7.1.x.gemfile
+  - gemfiles/rails7.1.x_sprockets_rails3.2.x.gemfile
+  - gemfiles/rails7.1.x_sprockets_rails3.3.x.gemfile
+  - gemfiles/rails7.1.x_sprockets_rails3.4.x.gemfile
+  - gemfiles/rails7.1.x_sprockets_rails3.5.x.gemfile
+  - gemfiles/rails7.2.x.gemfile
+  - gemfiles/rails7.2.x_sprockets_rails3.5.x.gemfile
+  - gemfiles/rails8.0.x.gemfile
+  - gemfiles/rails8.0.x_sprockets_rails3.5.x.gemfile
+  - gemfiles/rails8.1.x.gemfile
+  - gemfiles/rails8.1.x_sprockets_rails3.5.x.gemfile
 
 matrix:
   exclude:
@@ -121,6 +134,8 @@ matrix:
       gemfile: gemfiles/rails6.1.x_sprockets_rails3.3.x.gemfile
     - rvm: 2.3.8
       gemfile: gemfiles/rails6.1.x_sprockets_rails3.4.x.gemfile
+    - rvm: 2.3.8
+      gemfile: gemfiles/rails6.1.x_sprockets_rails3.5.x.gemfile
 
     # Rails 7.0.x
     - rvm: 2.3.8
@@ -135,6 +150,38 @@ matrix:
       gemfile: gemfiles/rails7.0.x_sprockets_rails3.3.x.gemfile
     - rvm: 2.3.8
       gemfile: gemfiles/rails7.0.x_sprockets_rails3.4.x.gemfile
+    - rvm: 2.3.8
+      gemfile: gemfiles/rails7.0.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 7.1.x
+    - rvm: 2.3.8
+      gemfile: gemfiles/rails7.1.x.gemfile
+    - rvm: 2.3.8
+      gemfile: gemfiles/rails7.1.x_sprockets_rails3.2.x.gemfile
+    - rvm: 2.3.8
+      gemfile: gemfiles/rails7.1.x_sprockets_rails3.3.x.gemfile
+    - rvm: 2.3.8
+      gemfile: gemfiles/rails7.1.x_sprockets_rails3.4.x.gemfile
+    - rvm: 2.3.8
+      gemfile: gemfiles/rails7.1.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 7.2.x
+    - rvm: 2.3.8
+      gemfile: gemfiles/rails7.2.x.gemfile
+    - rvm: 2.3.8
+      gemfile: gemfiles/rails7.2.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 8.0.x
+    - rvm: 2.3.8
+      gemfile: gemfiles/rails8.0.x.gemfile
+    - rvm: 2.3.8
+      gemfile: gemfiles/rails8.0.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 8.1.x
+    - rvm: 2.3.8
+      gemfile: gemfiles/rails8.1.x.gemfile
+    - rvm: 2.3.8
+      gemfile: gemfiles/rails8.1.x_sprockets_rails3.5.x.gemfile
 
     ###########################################################
     # Ruby 2.4.10
@@ -209,6 +256,8 @@ matrix:
       gemfile: gemfiles/rails6.1.x_sprockets_rails3.3.x.gemfile
     - rvm: 2.4.10
       gemfile: gemfiles/rails6.1.x_sprockets_rails3.4.x.gemfile
+    - rvm: 2.4.10
+      gemfile: gemfiles/rails6.1.x_sprockets_rails3.5.x.gemfile
 
     # Rails 7.0.x
     - rvm: 2.4.10
@@ -223,6 +272,38 @@ matrix:
       gemfile: gemfiles/rails7.0.x_sprockets_rails3.3.x.gemfile
     - rvm: 2.4.10
       gemfile: gemfiles/rails7.0.x_sprockets_rails3.4.x.gemfile
+    - rvm: 2.4.10
+      gemfile: gemfiles/rails7.0.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 7.1.x
+    - rvm: 2.4.10
+      gemfile: gemfiles/rails7.1.x.gemfile
+    - rvm: 2.4.10
+      gemfile: gemfiles/rails7.1.x_sprockets_rails3.2.x.gemfile
+    - rvm: 2.4.10
+      gemfile: gemfiles/rails7.1.x_sprockets_rails3.3.x.gemfile
+    - rvm: 2.4.10
+      gemfile: gemfiles/rails7.1.x_sprockets_rails3.4.x.gemfile
+    - rvm: 2.4.10
+      gemfile: gemfiles/rails7.1.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 7.2.x
+    - rvm: 2.4.10
+      gemfile: gemfiles/rails7.2.x.gemfile
+    - rvm: 2.4.10
+      gemfile: gemfiles/rails7.2.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 8.0.x
+    - rvm: 2.4.10
+      gemfile: gemfiles/rails8.0.x.gemfile
+    - rvm: 2.4.10
+      gemfile: gemfiles/rails8.0.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 8.1.x
+    - rvm: 2.4.10
+      gemfile: gemfiles/rails8.1.x.gemfile
+    - rvm: 2.4.10
+      gemfile: gemfiles/rails8.1.x_sprockets_rails3.5.x.gemfile
 
     ###########################################################
     # Ruby 2.5.9
@@ -277,6 +358,38 @@ matrix:
       gemfile: gemfiles/rails7.0.x_sprockets_rails3.3.x.gemfile
     - rvm: 2.5.9
       gemfile: gemfiles/rails7.0.x_sprockets_rails3.4.x.gemfile
+    - rvm: 2.5.9
+      gemfile: gemfiles/rails7.0.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 7.1.x
+    - rvm: 2.5.9
+      gemfile: gemfiles/rails7.1.x.gemfile
+    - rvm: 2.5.9
+      gemfile: gemfiles/rails7.1.x_sprockets_rails3.2.x.gemfile
+    - rvm: 2.5.9
+      gemfile: gemfiles/rails7.1.x_sprockets_rails3.3.x.gemfile
+    - rvm: 2.5.9
+      gemfile: gemfiles/rails7.1.x_sprockets_rails3.4.x.gemfile
+    - rvm: 2.5.9
+      gemfile: gemfiles/rails7.1.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 7.2.x
+    - rvm: 2.5.9
+      gemfile: gemfiles/rails7.2.x.gemfile
+    - rvm: 2.5.9
+      gemfile: gemfiles/rails7.2.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 8.0.x
+    - rvm: 2.5.9
+      gemfile: gemfiles/rails8.0.x.gemfile
+    - rvm: 2.5.9
+      gemfile: gemfiles/rails8.0.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 8.1.x
+    - rvm: 2.5.9
+      gemfile: gemfiles/rails8.1.x.gemfile
+    - rvm: 2.5.9
+      gemfile: gemfiles/rails8.1.x_sprockets_rails3.5.x.gemfile
 
     ###########################################################
     # Ruby 2.6.10
@@ -331,6 +444,38 @@ matrix:
       gemfile: gemfiles/rails7.0.x_sprockets_rails3.3.x.gemfile
     - rvm: 2.6.10
       gemfile: gemfiles/rails7.0.x_sprockets_rails3.4.x.gemfile
+    - rvm: 2.6.10
+      gemfile: gemfiles/rails7.0.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 7.1.x
+    - rvm: 2.6.10
+      gemfile: gemfiles/rails7.1.x.gemfile
+    - rvm: 2.6.10
+      gemfile: gemfiles/rails7.1.x_sprockets_rails3.2.x.gemfile
+    - rvm: 2.6.10
+      gemfile: gemfiles/rails7.1.x_sprockets_rails3.3.x.gemfile
+    - rvm: 2.6.10
+      gemfile: gemfiles/rails7.1.x_sprockets_rails3.4.x.gemfile
+    - rvm: 2.6.10
+      gemfile: gemfiles/rails7.1.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 7.2.x
+    - rvm: 2.6.10
+      gemfile: gemfiles/rails7.2.x.gemfile
+    - rvm: 2.6.10
+      gemfile: gemfiles/rails7.2.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 8.0.x
+    - rvm: 2.6.10
+      gemfile: gemfiles/rails8.0.x.gemfile
+    - rvm: 2.6.10
+      gemfile: gemfiles/rails8.0.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 8.1.x
+    - rvm: 2.6.10
+      gemfile: gemfiles/rails8.1.x.gemfile
+    - rvm: 2.6.10
+      gemfile: gemfiles/rails8.1.x_sprockets_rails3.5.x.gemfile
 
     ###########################################################
     # Ruby 2.7.8
@@ -393,6 +538,24 @@ matrix:
       gemfile: gemfiles/rails4.2.x_sprockets_rails3.1.x.gemfile
     - rvm: 2.7.8
       gemfile: gemfiles/rails4.2.x_sprockets_rails3.2.x.gemfile
+
+    # Rails 7.2.x
+    - rvm: 2.7.8
+      gemfile: gemfiles/rails7.2.x.gemfile
+    - rvm: 2.7.8
+      gemfile: gemfiles/rails7.2.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 8.0.x
+    - rvm: 2.7.8
+      gemfile: gemfiles/rails8.0.x.gemfile
+    - rvm: 2.7.8
+      gemfile: gemfiles/rails8.0.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 8.1.x
+    - rvm: 2.7.8
+      gemfile: gemfiles/rails8.1.x.gemfile
+    - rvm: 2.7.8
+      gemfile: gemfiles/rails8.1.x_sprockets_rails3.5.x.gemfile
 
     ###########################################################
     # Ruby 3.0.7
@@ -490,6 +653,24 @@ matrix:
     - rvm: 3.0.7
       gemfile: gemfiles/rails5.2.x_sprockets_rails3.4.x.gemfile
 
+    # Rails 7.2.x
+    - rvm: 3.0.7
+      gemfile: gemfiles/rails7.2.x.gemfile
+    - rvm: 3.0.7
+      gemfile: gemfiles/rails7.2.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 8.0.x
+    - rvm: 3.0.7
+      gemfile: gemfiles/rails8.0.x.gemfile
+    - rvm: 3.0.7
+      gemfile: gemfiles/rails8.0.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 8.1.x
+    - rvm: 3.0.7
+      gemfile: gemfiles/rails8.1.x.gemfile
+    - rvm: 3.0.7
+      gemfile: gemfiles/rails8.1.x_sprockets_rails3.5.x.gemfile
+
     ###########################################################
     # Ruby 3.1.7
     ###########################################################
@@ -585,6 +766,18 @@ matrix:
       gemfile: gemfiles/rails5.2.x_sprockets_rails3.3.x.gemfile
     - rvm: 3.1.7
       gemfile: gemfiles/rails5.2.x_sprockets_rails3.4.x.gemfile
+
+    # Rails 8.0.x
+    - rvm: 3.1.7
+      gemfile: gemfiles/rails8.0.x.gemfile
+    - rvm: 3.1.7
+      gemfile: gemfiles/rails8.0.x_sprockets_rails3.5.x.gemfile
+
+    # Rails 8.1.x
+    - rvm: 3.1.7
+      gemfile: gemfiles/rails8.1.x.gemfile
+    - rvm: 3.1.7
+      gemfile: gemfiles/rails8.1.x_sprockets_rails3.5.x.gemfile
 
     ###########################################################
     # Ruby 3.2.11
