@@ -274,6 +274,10 @@ Tree structure of the [Carousel component from Bootstrap](https://getbootstrap.c
     1. [`component_partial_path`](docs/%D0%A5%D0%B5%D0%BB%D0%BF%D0%B5%D1%80-component_partial_path.md)
 1. Additional helpers for the BEM methodology
     1. [`bem_attrs_for`](docs/%D0%A5%D0%B5%D0%BB%D0%BF%D0%B5%D1%80-bem_attrs_for.md)
+    1. [`bem_dom_class`](docs/%D0%A5%D0%B5%D0%BB%D0%BF%D0%B5%D1%80%D1%8B-bem_dom.md#bem_dom_class)
+    1. [`bem_dom_id`](docs/%D0%A5%D0%B5%D0%BB%D0%BF%D0%B5%D1%80%D1%8B-bem_dom.md#bem_dom_id)
+    1. [`bem_dom_class_selector`](docs/%D0%A5%D0%B5%D0%BB%D0%BF%D0%B5%D1%80%D1%8B-bem_dom.md#bem_dom_class_selector)
+    1. [`bem_dom_id_selector`](docs/%D0%A5%D0%B5%D0%BB%D0%BF%D0%B5%D1%80%D1%8B-bem_dom.md#bem_dom_id_selector)
     1. [`bem_mix`](docs/%D0%A5%D0%B5%D0%BB%D0%BF%D0%B5%D1%80-bem_mix.md)
     1. [`bem_mods`](docs/%D0%A5%D0%B5%D0%BB%D0%BF%D0%B5%D1%80-bem_mods.md)
     1. [`block_tag`](docs/%D0%A5%D0%B5%D0%BB%D0%BF%D0%B5%D1%80-block_tag.md)
