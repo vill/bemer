@@ -1,0 +1,54 @@
+name: RSpec
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Ruby ${{ matrix.ruby }}
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        ruby:
+          - '2.3.8'
+          - '2.4.10'
+          - '2.5.9'
+          - '2.6.10'
+          - '2.7.8'
+          - '3.0.7'
+          - '3.1.7'
+          - '3.2.11'
+          - '3.3.14'
+          - '3.4.13'
+          - '4.0.10'
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Run RSpec compatibility tests
+        env:
+          RUBY_VERSION: ${{ matrix.ruby }}
+        run: |
+          docker run --rm \
+            --volume "$GITHUB_WORKSPACE:/app" \
+            --workdir /app \
+            --env LANG=C.UTF-8 \
+            --env LC_ALL=C.UTF-8 \
+            --env CI=true \
+            "ruby:$RUBY_VERSION" bash -ec '
+              ruby -e "abort %q(UTF-8 locale is not active) unless Encoding.default_external == Encoding::UTF_8"
+              rm -f Gemfile.lock
+              gem update --system 3.3.26
+              bundle config --local path vendor/bundle
+              bundle install --quiet --jobs "$(nproc)"
+              ruby -v
+              bundle exec rake wwtd:local
+            '
