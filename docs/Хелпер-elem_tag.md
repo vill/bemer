@@ -36,3 +36,10 @@ elem_tag 'block_name', 'elem_name' # => <div class="block_name__elem_name"></div
 ## Допустимые параметры
 
 Все параметры такие же как и у [хелпера `block_tag`](Хелпер-block_tag.md#%D0%94%D0%BE%D0%BF%D1%83%D1%81%D1%82%D0%B8%D0%BC%D1%8B%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B).
+
+В [параметре `tag`](%D0%A5%D0%B5%D0%BB%D0%BF%D0%B5%D1%80-block_tag.md#%D0%9F%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80-tag) подчёркивания заменяются дефисами только в именах, переданных символом:
+
+```ruby
+elem_tag :articles, :list, tag: :turbo_frame, id: 'articles-list'
+# => <turbo-frame id="articles-list" class="articles__list"></turbo-frame>
+```

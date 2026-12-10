@@ -152,3 +152,15 @@
 /   <div data-bem="{"block2__elem":{}}" class="block2__elem i-bem"></div>
 / </div>
 ```
+
+Правило [параметра `tag`](%D0%A5%D0%B5%D0%BB%D0%BF%D0%B5%D1%80-block_tag.md#%D0%9F%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80-tag) действует и для тега по умолчанию, и для тега отдельного узла: `:turbo_frame` рендерится как `<turbo-frame>`, а строка `'turbo_frame'` сохраняет подчёркивание.
+
+```slim
+/ Тег по умолчанию для узлов компонента
+= define_component tag: :turbo_frame do |component|
+  = component.block :articles, id: 'articles'
+
+/ Тот же тег задан на отдельном узле
+= define_component do |component|
+  = component.block :articles, tag: :turbo_frame, id: 'articles'
+```
