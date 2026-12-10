@@ -42,6 +42,7 @@ RSpec.describe Bemer::Railtie do
 
     helper_methods = %i[
       block_tag elem_tag bem_mix bem_mods render_component
+      bem_dom_class bem_dom_id bem_dom_class_selector bem_dom_id_selector
       refine_component define_templates define_component
       component_pack component_asset_path component_partial_path
     ]
