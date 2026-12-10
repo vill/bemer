@@ -1,4 +1,5 @@
 name: RSpec
+run-name: "RSpec (Ruby: ${{ inputs.ruby }}, branch: ${{ github.ref_name }}, ref: ${{ github.sha }})"
 
 on:
   workflow_dispatch:
