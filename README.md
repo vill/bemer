@@ -1,5 +1,7 @@
 # Bemer
 
+[![RSpec](https://github.com/vill/bemer/actions/workflows/rspec.yml/badge.svg)](https://github.com/vill/bemer/actions/workflows/rspec.yml)
+
 1. Build reusable UI components for Ruby on Rails applications.
 1. Develop Ruby on Rails applications using the `BEM` methodology.
 
