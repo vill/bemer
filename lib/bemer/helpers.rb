@@ -10,6 +10,10 @@ module Bemer
       Bemer::Tag.new(block, element, **options, &content).render
     end
 
+    def bem_dom_class(block, element = nil)
+      Bemer.bem_class(block, element)
+    end
+
     def bem_mix(*mix)
       Bemer::Mixes.new(mix).to_s
     end
