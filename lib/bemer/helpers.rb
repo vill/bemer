@@ -14,6 +14,10 @@ module Bemer
       Bemer.bem_class(block, element)
     end
 
+    def bem_dom_id(block, element = nil)
+      Bemer.bem_class(block, element)
+    end
+
     def bem_mix(*mix)
       Bemer::Mixes.new(mix).to_s
     end
