@@ -194,9 +194,17 @@ block_tag :block, mods: { size: :small }, bem: true
 
 ### Параметр `tag`
 
-Добавляет или удаляет html тег, допустимые значения: `Symbol`, `String`, `false` и `nil`.
+Задаёт или отключает HTML-тег. Допустимые значения: `Symbol`, `String`, `false` и `nil`.
+
+Если имя тега передано символом, все подчёркивания (`_`) заменяются дефисами (`-`). Если имя передано строкой, подчёркивания сохраняются.
 
 ```ruby
+block_tag :articles, tag: :turbo_frame, id: 'articles', data: { turbo_action: 'advance' }
+# => <turbo-frame id="articles" data-turbo-action="advance" class="articles"></turbo-frame>
+
+block_tag :articles, tag: 'turbo_frame'
+# => <turbo_frame class="articles"></turbo_frame>
+
 block_tag :block, tag: :span, content: 'Block content'
 # => <span class="block">Block content</span>
 

@@ -151,7 +151,9 @@ module Bemer
     end
 
     def default_tag
-      block? ? Bemer.default_block_tag : Bemer.default_element_tag
+      tag = block? ? Bemer.default_block_tag : Bemer.default_element_tag
+
+      tag.instance_of?(Symbol) ? build_tag(tag) : tag
     end
   end
 end
