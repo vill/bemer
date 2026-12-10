@@ -7,6 +7,16 @@ RSpec.describe Bemer::Entity do
     it { expect(entity.cls).to match_array(%w[class-1 class_2 class-3 class_4]) }
   end
 
+  describe '#tag' do
+    it 'replaces all underscores in a symbol tag' do
+      expect(described_class.new(:block, tag: :my_turbo_frame).tag).to eq :'my-turbo-frame'
+    end
+
+    it 'preserves underscores in a string tag' do
+      expect(described_class.new(:block, tag: 'my_turbo_frame').tag).to eq :my_turbo_frame
+    end
+  end
+
   context 'when a block' do
     subject(:block) { described_class.new(:block) }
 
