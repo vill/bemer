@@ -24,6 +24,12 @@ module Bemer
       name.empty? ? name : ".#{name}"
     end
 
+    def bem_dom_id_selector(block, element = nil)
+      id = bem_dom_id(block, element)
+
+      id.empty? ? id : "##{id}"
+    end
+
     def bem_mix(*mix)
       Bemer::Mixes.new(mix).to_s
     end
