@@ -78,9 +78,14 @@ module Bemer
     end
 
     def build_tag(new_tag)
-      return new_tag if new_tag.nil? || new_tag.instance_of?(Symbol)
+      return if new_tag.nil?
 
-      new_tag.blank? ? '' : new_tag.to_sym
+      case new_tag
+      when Symbol
+        new_tag.to_s.dasherize.to_sym
+      else
+        new_tag.blank? ? '' : new_tag.to_sym
+      end
     end
 
     def build_attrs(new_attrs)
